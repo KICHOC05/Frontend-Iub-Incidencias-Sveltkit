@@ -1,0 +1,37 @@
+{
+	"name": "my-app",
+	"private": true,
+	"version": "0.0.1",
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"start": "node build",
+		"test:ui": "node tests/browser.mjs",
+		"test:catalogos": "node tests/catalogos.mjs",
+		"test:permisos": "node tests/permisos.mjs",
+		"test:incidencias-catalogos": "node tests/incidencia-catalogos.mjs",
+		"test:incidencias": "node tests/incidencias.mjs",
+		"test:notificaciones": "node tests/notificaciones.mjs",
+		"prepare": "svelte-kit sync || echo ''"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-node": "^6.0.0",
+		"@sveltejs/kit": "^3.0.0",
+		"@sveltejs/vite-plugin-svelte": "^7.2.0",
+		"jsqr": "^1.4.0",
+		"playwright": "^1.64.1",
+		"pngjs": "^7.0.0",
+		"svelte": "^5.57.1",
+		"vite": "^8.3.0"
+	},
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
+	},
+	"dependencies": {
+		"jspdf": "^4.2.1",
+		"qrcode": "^1.5.4"
+	}
+}

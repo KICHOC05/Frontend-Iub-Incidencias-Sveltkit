@@ -1,0 +1,16 @@
+.git
+.gitignore
+.env
+.env.*
+.npmrc
+node_modules
+.svelte-kit
+build
+.output
+.vercel
+.netlify
+.vscode
+.idea
+tests
+*.log
+README.md

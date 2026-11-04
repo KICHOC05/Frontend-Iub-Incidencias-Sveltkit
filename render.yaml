@@ -1,0 +1,24 @@
+# Repo con package.json en su raiz: esta plantilla funciona sin cambios de ruta.
+# Repo que contiene my-app/: anade rootDir: my-app debajo de runtime
+# y selecciona my-app/render.yaml como Blueprint Path al importarla.
+services:
+  - type: web
+    name: iub-incidencias-frontend
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev --no-audit --no-fund && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "24.15.0"
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: PUBLIC_API_BASE_URL
+        sync: false
+      - key: PUBLIC_AUX_API_BASE_URL
+        sync: false
+      - key: PUBLIC_PORTAL_URL
+        sync: false
