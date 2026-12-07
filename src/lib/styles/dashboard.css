@@ -324,3 +324,30 @@ body:has(.user-modal[open]) { overflow: hidden; }
     .catalog-filters .field { width: 100%; }
     .catalog-filters select { max-width: none; }
 }
+
+/* Reportes de incidencias. */
+.reports-admin-chip { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border: 1px solid #e5d68d; border-radius: 7px; background: #fff9df; color: #715c11; font-size: 11px; font-weight: 650; white-space: nowrap; }
+.reports-panel { margin-bottom: 25px; }
+.reports-filters { padding-top: 25px; flex-wrap: wrap; }
+.reports-filters .field { min-width: 150px; }
+.reports-filters input[type='date'] { max-width: 190px; }
+.reports-filters select { max-width: 220px; }
+.reports-validacion { padding: 0 28px 22px; }
+.reports-validacion .alert { margin-bottom: 0; }
+.spinner-inline { width: 12px; height: 12px; border-width: 2px; color: var(--muted); }
+.reports-actions-body { padding: 0 28px 26px; }
+.reports-action-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+.reports-hint { color: var(--muted); font-size: 12px; margin: 14px 0 0; line-height: 1.6; }
+.reports-actions-body .alert { margin: 16px 0 0; }
+.reports-table { min-width: 1180px; }
+.reports-table td { max-width: 260px; }
+.reports-description { display: block; color: var(--muted); font-size: 11px; margin-top: 7px; line-height: 1.5; overflow-wrap: anywhere; }
+.reports-mail-form { display: grid; gap: 20px; }
+.reports-mail-form .alert { margin-bottom: 0; }
+@media (max-width: 600px) {
+    .reports-admin-chip { white-space: normal; }
+    .reports-filters, .reports-actions-body, .reports-validacion { padding-inline: 20px; }
+    .reports-filters .field { width: 100%; }
+    .reports-filters input[type='date'], .reports-filters select { max-width: none; }
+    .reports-action-buttons .button { flex: 1 1 100%; }
+}

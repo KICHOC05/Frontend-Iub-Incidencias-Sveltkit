@@ -20,6 +20,7 @@
 		{ href: '/usuarios-rol', label: 'Usuarios y roles', icon: 'users', group: '', admin: true },
 		{ href: '/moduloxrol', label: 'Permisos por rol', icon: 'lock', group: '', admin: true },
 		{ href: '/incidencias', label: 'Incidencias', icon: 'activity', group: 'INCIDENCIAS', admin: true },
+		{ href: '/reportes', label: 'Reportes', icon: 'download', group: '', admin: true },
 		{ href: '/prioridades', label: 'Prioridades', icon: 'activity', group: '', roles: ['ADMINISTRADOR', 'DOCENTE'] },
 		{ href: '/categorias-incidencia', label: 'Categorías de incidencia', icon: 'grid', group: '', admin: true },
 		{ href: '/estados-incidencia', label: 'Estados de incidencia', icon: 'check', group: '', admin: true },
