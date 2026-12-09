@@ -15,6 +15,7 @@
 		"test:incidencias": "node tests/incidencias.mjs",
 		"test:notificaciones": "node tests/notificaciones.mjs",
 		"test:reportes": "node tests/reportes.mjs",
+		"test:powerbi": "node tests/powerbi.mjs",
 		"prepare": "svelte-kit sync || echo ''"
 	},
 	"devDependencies": {

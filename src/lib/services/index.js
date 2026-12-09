@@ -7,3 +7,4 @@ export { rolesApi, modulosApi, usuariosRolApi, moduloxrolApi } from './api_catal
 export { categoriasIncidenciaApi, prioridadesApi, estadosIncidenciaApi, listActivePriorities } from './api_catalogos.js';
 export { getIncidentOptions, createIncident, listIncidents, getIncident } from './api_incidencias.js';
 export { obtenerIncidencias, obtenerOpciones, generarPDF, generarExcel, enviarCorreo, descargarArchivo } from './reportes.service.js';
+export { getPowerBiEmbedConfig } from './api_powerbi.js';

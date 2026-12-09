@@ -14,7 +14,7 @@
 
 	async function navigateAfterLogin() {
 		const target = new URL(page.url.searchParams.get('next') || '/dashboard', page.url.origin);
-		const allowed = ['/dashboard', '/inicio', '/usuarios', '/usuarios/nuevo', '/perfil', '/salud', '/incidencias', '/reportes', '/notificaciones'];
+		const allowed = ['/dashboard', '/inicio', '/usuarios', '/usuarios/nuevo', '/perfil', '/salud', '/incidencias', '/reportes', '/dashboard-incidencias', '/notificaciones'];
 		const incident = /^\/incidencias\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(target.pathname);
 		const scan = /^\/reportar\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(target.pathname);
 		const catalog = ['/edificios', '/ubicaciones', '/qr-ubicacion', '/roles', '/modulos', '/usuarios-rol', '/moduloxrol', '/categorias-incidencia', '/prioridades', '/estados-incidencia'].includes(target.pathname);

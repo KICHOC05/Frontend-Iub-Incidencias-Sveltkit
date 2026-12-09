@@ -7,7 +7,7 @@
 	import Icon from '../common/Icon.svelte';
 	import NotificationBell from '../Notificaciones/NotificationBell.svelte';
 	let { dashboard = false, menuOpen = false, onToggleMenu = () => {} } = $props();
-	let section = $derived(({ '/notificaciones': 'Notificaciones', '/categorias-incidencia': 'Categorías de incidencia', '/prioridades': 'Prioridades', '/estados-incidencia': 'Estados de incidencia', '/roles': 'Roles', '/modulos': 'Módulos', '/usuarios-rol': 'Usuarios y roles', '/moduloxrol': 'Permisos por rol', '/edificios': 'Edificios', '/ubicaciones': 'Ubicaciones', '/qr-ubicacion': 'Códigos QR' })[page.url.pathname] || (page.url.pathname.startsWith('/incidencias') ? 'Incidencias' : page.url.pathname.startsWith('/usuarios') ? 'Usuarios' : page.url.pathname === '/perfil' ? 'Mi perfil' : page.url.pathname === '/salud' ? 'Estado de servicios' : 'Resumen'));
+	let section = $derived(({ '/notificaciones': 'Notificaciones', '/categorias-incidencia': 'Categorías de incidencia', '/prioridades': 'Prioridades', '/estados-incidencia': 'Estados de incidencia', '/roles': 'Roles', '/modulos': 'Módulos', '/usuarios-rol': 'Usuarios y roles', '/moduloxrol': 'Permisos por rol', '/edificios': 'Edificios', '/ubicaciones': 'Ubicaciones', '/qr-ubicacion': 'Códigos QR', '/dashboard-incidencias': 'Dashboard de incidencias' })[page.url.pathname] || (page.url.pathname.startsWith('/incidencias') ? 'Incidencias' : page.url.pathname.startsWith('/usuarios') ? 'Usuarios' : page.url.pathname === '/perfil' ? 'Mi perfil' : page.url.pathname === '/salud' ? 'Estado de servicios' : 'Resumen'));
 </script>
 
 {#if dashboard}
